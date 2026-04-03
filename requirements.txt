@@ -1,0 +1,6 @@
+opencv-python
+moviepy
+deepface
+librosa
+mediapipe
+numpy
